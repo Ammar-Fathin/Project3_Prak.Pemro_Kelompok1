@@ -1,9 +1,5 @@
-# File ini berisi "cetakan" (class) untuk objek-objek dalam aplikasi.
-# date: tipe data tanggal.
 from datetime import date
-# Enum: daftar pilihan nilai yang tetap.
 from enum import Enum
-# Optional[X]: nilai boleh bertipe X atau None (kosong).
 from typing import Optional
 
 

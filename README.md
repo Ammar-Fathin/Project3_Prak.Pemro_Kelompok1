@@ -103,6 +103,6 @@ copy .env.example .env      # lalu isi DB_PASSWORD dengan password root
 
 | Nama | NIM | Kontribusi |
 |------|-----|------------|
-| Fathma Daniswara T.P | K3525060 | `peralatan_manager.py` |
-| Muhammad Ammar Fathin | K3525065 | `mahasiswa_manager.py` |
-| Sheva Jalu Atmaja | K3525073 | `transaksi_manager.py` |
+| Fathma Daniswara T.P | K3525060 | `peralatan_manager.py & sqema.sql` |
+| Muhammad Ammar Fathin | K3525065 | `mahasiswa_manager.py & sqema.sql` |
+| Sheva Jalu Atmaja | K3525073 | `transaksi_manager.py & database.py` |
